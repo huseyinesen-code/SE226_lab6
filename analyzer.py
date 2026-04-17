@@ -1,0 +1,16 @@
+def calculate_mean(num_list):
+    if not num_list:
+        raise ValueError("Cannot calculate mean of an empty list.")
+    return sum(num_list) / len(num_list)
+ 
+ 
+def find_maximum(num_list):
+    if not num_list:
+        raise ValueError("Cannot find maximum of an empty list.")
+    return max(num_list)
+ 
+ 
+def find_minimum(num_list):
+    if not num_list:
+        raise ValueError("Cannot find minimum of an empty list.")
+    return min(num_list)
